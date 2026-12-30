@@ -1,0 +1,25 @@
+Nodos asignados: nodo[12-14,21,25]
+Procesos: 2
+Tiempo secuencial: 0.447077
+Tiempo arbol: 0.446961
+Tiempo de la función de MPI: 0.446934
+Procesos: 3
+Tiempo secuencial: 0.908842
+Tiempo arbol: 0.901626
+Tiempo de la función de MPI: 0.903127
+Procesos: 4
+Tiempo secuencial: 1.478423
+Tiempo arbol: 0.971372
+Tiempo de la función de MPI: 0.974996
+Procesos: 5
+Tiempo secuencial: 2.431554
+Tiempo arbol: 1.411559
+Tiempo de la función de MPI: 1.911205
+Procesos: 10
+Tiempo secuencial: 5.406281
+Tiempo arbol: 1.806358
+Tiempo de la función de MPI: 1.855256
+Procesos: 20
+Tiempo secuencial: 10.755985
+Tiempo arbol: 2.366585
+Tiempo de la función de MPI: 2.586918

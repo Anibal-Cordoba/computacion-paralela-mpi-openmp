@@ -1,0 +1,4 @@
+*.bin
+*.o
+*-salida.txt
+*-error.txt

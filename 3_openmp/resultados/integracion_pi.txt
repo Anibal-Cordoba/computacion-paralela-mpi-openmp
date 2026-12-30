@@ -1,0 +1,20 @@
+CPU:  AMD Ryzen 5 8600G w/ Radeon 760M Graphics   Hilos disponibles: 12
+Resultado secuencial: pi = 3.14159, tiempo: 0.249628 segundos
+Hilos: 2, Reduction: pi = 3.14159, tiempo: 0.127092 segundos, Speedup: 1.96415, eficiencia 0.982073
+Hilos: 2, Critical: pi = 3.14159, tiempo: 0.136353 segundos, Speedup: 1.83075, eficiencia 0.915377
+Hilos: 2, Ordered: pi = 3.14159, tiempo: 0.602866 segundos, Speedup: 0.414069, eficiencia 0.207035
+Hilos: 4, Reduction: pi = 3.14159, tiempo: 0.0945436 segundos, Speedup: 2.64035, eficiencia 0.660088
+Hilos: 4, Critical: pi = 3.14159, tiempo: 0.0787728 segundos, Speedup: 3.16896, eficiencia 0.792241
+Hilos: 4, Ordered: pi = 3.14159, tiempo: 0.621066 segundos, Speedup: 0.401935, eficiencia 0.100484
+Hilos: 6, Reduction: pi = 3.14159, tiempo: 0.0669079 segundos, Speedup: 3.73092, eficiencia 0.62182
+Hilos: 6, Critical: pi = 3.14159, tiempo: 0.0681131 segundos, Speedup: 3.66491, eficiencia 0.610818
+Hilos: 6, Ordered: pi = 3.14159, tiempo: 0.592078 segundos, Speedup: 0.421614, eficiencia 0.0702689
+Hilos: 8, Reduction: pi = 3.14159, tiempo: 0.0548453 segundos, Speedup: 4.5515, eficiencia 0.568937
+Hilos: 8, Critical: pi = 3.14159, tiempo: 0.0542421 segundos, Speedup: 4.60211, eficiencia 0.575264
+Hilos: 8, Ordered: pi = 3.14159, tiempo: 0.61773 segundos, Speedup: 0.404105, eficiencia 0.0505132
+Hilos: 10, Reduction: pi = 3.14159, tiempo: 0.0461815 segundos, Speedup: 5.40537, eficiencia 0.540537
+Hilos: 10, Critical: pi = 3.14159, tiempo: 0.0447226 segundos, Speedup: 5.5817, eficiencia 0.55817
+Hilos: 10, Ordered: pi = 3.14159, tiempo: 0.594496 segundos, Speedup: 0.419899, eficiencia 0.0419899
+Hilos: 12, Reduction: pi = 3.14159, tiempo: 0.0534127 segundos, Speedup: 4.67357, eficiencia 0.389464
+Hilos: 12, Critical: pi = 3.14159, tiempo: 0.0386166 segundos, Speedup: 6.46427, eficiencia 0.538689
+Hilos: 12, Ordered: pi = 3.14159, tiempo: 0.589966 segundos, Speedup: 0.423123, eficiencia 0.0352603

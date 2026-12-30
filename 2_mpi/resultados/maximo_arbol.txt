@@ -1,0 +1,7 @@
+Nodos asignados: nodo[12-14,21,25]
+Proceso 0 tiene el valor de a: 1.10
+Proceso 2 tiene el valor de a: 1.14
+Proceso 1 tiene el valor de a: 1.12
+Proceso 3 tiene el valor de a: 1.16
+Proceso 4 tiene el valor de a: 1.18
+El dato máximo es 1.18 y se encuentra en el proceso 4

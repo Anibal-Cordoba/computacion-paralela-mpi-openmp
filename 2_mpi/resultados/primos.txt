@@ -1,0 +1,6 @@
+Nodos asignados: nodo[12-15,21]
+Particion 1000: 10000 bloques, total de primos hasta 10000000 = 664579
+Particion 10000: 1000 bloques, total de primos hasta 10000000 = 664579
+Particion 100000: 100 bloques, total de primos hasta 10000000 = 664579
+Particion 1000000: 10 bloques, total de primos hasta 10000000 = 664579
+Particion 2000000: 5 bloques, total de primos hasta 10000000 = 664579

@@ -1,0 +1,193 @@
+CPU:  AMD Ryzen 5 8600G w/ Radeon 760M Graphics   Hilos disponibles: 12
+Tamaño de la matriz: 2000x2000
+Suma total secuencial: 18012603, Tiempo: 0.003314 segundos
+Suma total (por filas): 18012603, Tiempo: 0.003195 segundos
+Suma total (por columnas): 18012603, Tiempo: 0.005522 segundos
+Número de hilos: 1
+Speedup (por filas): 1.037174, Eficiencia: 1.037174
+Speedup (por columnas): 0.600155, Eficiencia: 0.600155
+
+Tamaño de la matriz: 2000x2000
+Suma total secuencial: 18012603, Tiempo: 0.003387 segundos
+Suma total (por filas): 18012603, Tiempo: 0.001621 segundos
+Suma total (por columnas): 18012603, Tiempo: 0.002780 segundos
+Número de hilos: 2
+Speedup (por filas): 2.089309, Eficiencia: 1.044655
+Speedup (por columnas): 1.218328, Eficiencia: 0.609164
+
+Tamaño de la matriz: 2000x2000
+Suma total secuencial: 18012603, Tiempo: 0.003306 segundos
+Suma total (por filas): 18012603, Tiempo: 0.000912 segundos
+Suma total (por columnas): 18012603, Tiempo: 0.001533 segundos
+Número de hilos: 4
+Speedup (por filas): 3.623536, Eficiencia: 0.905884
+Speedup (por columnas): 2.155813, Eficiencia: 0.538953
+
+Tamaño de la matriz: 2000x2000
+Suma total secuencial: 18012603, Tiempo: 0.003347 segundos
+Suma total (por filas): 18012603, Tiempo: 0.000995 segundos
+Suma total (por columnas): 18012603, Tiempo: 0.003317 segundos
+Número de hilos: 6
+Speedup (por filas): 3.363812, Eficiencia: 0.560635
+Speedup (por columnas): 1.008863, Eficiencia: 0.168144
+
+Tamaño de la matriz: 2000x2000
+Suma total secuencial: 18012603, Tiempo: 0.003423 segundos
+Suma total (por filas): 18012603, Tiempo: 0.000796 segundos
+Suma total (por columnas): 18012603, Tiempo: 0.002970 segundos
+Número de hilos: 8
+Speedup (por filas): 4.299746, Eficiencia: 0.537468
+Speedup (por columnas): 1.152336, Eficiencia: 0.144042
+
+Tamaño de la matriz: 2000x2000
+Suma total secuencial: 18012603, Tiempo: 0.003546 segundos
+Suma total (por filas): 18012603, Tiempo: 0.000566 segundos
+Suma total (por columnas): 18012603, Tiempo: 0.002217 segundos
+Número de hilos: 12
+Speedup (por filas): 6.265061, Eficiencia: 0.522088
+Speedup (por columnas): 1.599492, Eficiencia: 0.133291
+
+Tamaño de la matriz: 5000x5000
+Suma total secuencial: 112510308, Tiempo: 0.020705 segundos
+Suma total (por filas): 112510308, Tiempo: 0.020039 segundos
+Suma total (por columnas): 112510308, Tiempo: 0.096534 segundos
+Número de hilos: 1
+Speedup (por filas): 1.033257, Eficiencia: 1.033257
+Speedup (por columnas): 0.214487, Eficiencia: 0.214487
+
+Tamaño de la matriz: 5000x5000
+Suma total secuencial: 112510308, Tiempo: 0.019127 segundos
+Suma total (por filas): 112510308, Tiempo: 0.009888 segundos
+Suma total (por columnas): 112510308, Tiempo: 0.049894 segundos
+Número de hilos: 2
+Speedup (por filas): 1.934316, Eficiencia: 0.967158
+Speedup (por columnas): 0.383359, Eficiencia: 0.191680
+
+Tamaño de la matriz: 5000x5000
+Suma total secuencial: 112510308, Tiempo: 0.020850 segundos
+Suma total (por filas): 112510308, Tiempo: 0.006390 segundos
+Suma total (por columnas): 112510308, Tiempo: 0.028678 segundos
+Número de hilos: 4
+Speedup (por filas): 3.262637, Eficiencia: 0.815659
+Speedup (por columnas): 0.727021, Eficiencia: 0.181755
+
+Tamaño de la matriz: 5000x5000
+Suma total secuencial: 112510308, Tiempo: 0.019322 segundos
+Suma total (por filas): 112510308, Tiempo: 0.004885 segundos
+Suma total (por columnas): 112510308, Tiempo: 0.024708 segundos
+Número de hilos: 6
+Speedup (por filas): 3.955169, Eficiencia: 0.659195
+Speedup (por columnas): 0.782019, Eficiencia: 0.130337
+
+Tamaño de la matriz: 5000x5000
+Suma total secuencial: 112510308, Tiempo: 0.020258 segundos
+Suma total (por filas): 112510308, Tiempo: 0.004309 segundos
+Suma total (por columnas): 112510308, Tiempo: 0.020555 segundos
+Número de hilos: 8
+Speedup (por filas): 4.700766, Eficiencia: 0.587596
+Speedup (por columnas): 0.985561, Eficiencia: 0.123195
+
+Tamaño de la matriz: 5000x5000
+Suma total secuencial: 112510308, Tiempo: 0.019931 segundos
+Suma total (por filas): 112510308, Tiempo: 0.004286 segundos
+Suma total (por columnas): 112510308, Tiempo: 0.015499 segundos
+Número de hilos: 12
+Speedup (por filas): 4.650514, Eficiencia: 0.387543
+Speedup (por columnas): 1.285943, Eficiencia: 0.107162
+
+Tamaño de la matriz: 10000x10000
+Suma total secuencial: 450029111, Tiempo: 0.080575 segundos
+Suma total (por filas): 450029111, Tiempo: 0.081562 segundos
+Suma total (por columnas): 450029111, Tiempo: 0.494235 segundos
+Número de hilos: 1
+Speedup (por filas): 0.987898, Eficiencia: 0.987898
+Speedup (por columnas): 0.163030, Eficiencia: 0.163030
+
+Tamaño de la matriz: 10000x10000
+Suma total secuencial: 450029111, Tiempo: 0.080967 segundos
+Suma total (por filas): 450029111, Tiempo: 0.041395 segundos
+Suma total (por columnas): 450029111, Tiempo: 0.266526 segundos
+Número de hilos: 2
+Speedup (por filas): 1.955977, Eficiencia: 0.977988
+Speedup (por columnas): 0.303787, Eficiencia: 0.151893
+
+Tamaño de la matriz: 10000x10000
+Suma total secuencial: 450029111, Tiempo: 0.079641 segundos
+Suma total (por filas): 450029111, Tiempo: 0.025384 segundos
+Suma total (por columnas): 450029111, Tiempo: 0.141915 segundos
+Número de hilos: 4
+Speedup (por filas): 3.137431, Eficiencia: 0.784358
+Speedup (por columnas): 0.561187, Eficiencia: 0.140297
+
+Tamaño de la matriz: 10000x10000
+Suma total secuencial: 450029111, Tiempo: 0.078399 segundos
+Suma total (por filas): 450029111, Tiempo: 0.017199 segundos
+Suma total (por columnas): 450029111, Tiempo: 0.116028 segundos
+Número de hilos: 6
+Speedup (por filas): 4.558223, Eficiencia: 0.759704
+Speedup (por columnas): 0.675687, Eficiencia: 0.112614
+
+Tamaño de la matriz: 10000x10000
+Suma total secuencial: 450029111, Tiempo: 0.078601 segundos
+Suma total (por filas): 450029111, Tiempo: 0.016790 segundos
+Suma total (por columnas): 450029111, Tiempo: 0.098066 segundos
+Número de hilos: 8
+Speedup (por filas): 4.681518, Eficiencia: 0.585190
+Speedup (por columnas): 0.801514, Eficiencia: 0.100189
+
+Tamaño de la matriz: 10000x10000
+Suma total secuencial: 450029111, Tiempo: 0.103678 segundos
+Suma total (por filas): 450029111, Tiempo: 0.012223 segundos
+Suma total (por columnas): 450029111, Tiempo: 0.081949 segundos
+Número de hilos: 12
+Speedup (por filas): 8.482301, Eficiencia: 0.706858
+Speedup (por columnas): 1.265159, Eficiencia: 0.105430
+
+Tamaño de la matriz: 15000x15000
+Suma total secuencial: 1012530109, Tiempo: 0.173883 segundos
+Suma total (por filas): 1012530109, Tiempo: 0.163213 segundos
+Suma total (por columnas): 1012530109, Tiempo: 1.322917 segundos
+Número de hilos: 1
+Speedup (por filas): 1.065373, Eficiencia: 1.065373
+Speedup (por columnas): 0.131439, Eficiencia: 0.131439
+
+Tamaño de la matriz: 15000x15000
+Suma total secuencial: 1012530109, Tiempo: 0.176075 segundos
+Suma total (por filas): 1012530109, Tiempo: 0.088518 segundos
+Suma total (por columnas): 1012530109, Tiempo: 0.697399 segundos
+Número de hilos: 2
+Speedup (por filas): 1.989146, Eficiencia: 0.994573
+Speedup (por columnas): 0.252474, Eficiencia: 0.126237
+
+Tamaño de la matriz: 15000x15000
+Suma total secuencial: 1012530109, Tiempo: 0.181246 segundos
+Suma total (por filas): 1012530109, Tiempo: 0.052655 segundos
+Suma total (por columnas): 1012530109, Tiempo: 0.417694 segundos
+Número de hilos: 4
+Speedup (por filas): 3.442152, Eficiencia: 0.860538
+Speedup (por columnas): 0.433919, Eficiencia: 0.108480
+
+Tamaño de la matriz: 15000x15000
+Suma total secuencial: 1012530109, Tiempo: 0.174128 segundos
+Suma total (por filas): 1012530109, Tiempo: 0.036478 segundos
+Suma total (por columnas): 1012530109, Tiempo: 0.297638 segundos
+Número de hilos: 6
+Speedup (por filas): 4.773505, Eficiencia: 0.795584
+Speedup (por columnas): 0.585030, Eficiencia: 0.097505
+
+Tamaño de la matriz: 15000x15000
+Suma total secuencial: 1012530109, Tiempo: 0.175453 segundos
+Suma total (por filas): 1012530109, Tiempo: 0.038303 segundos
+Suma total (por columnas): 1012530109, Tiempo: 0.262349 segundos
+Número de hilos: 8
+Speedup (por filas): 4.580642, Eficiencia: 0.572580
+Speedup (por columnas): 0.668778, Eficiencia: 0.083597
+
+Tamaño de la matriz: 15000x15000
+Suma total secuencial: 1012530109, Tiempo: 0.175311 segundos
+Suma total (por filas): 1012530109, Tiempo: 0.031282 segundos
+Suma total (por columnas): 1012530109, Tiempo: 0.228973 segundos
+Número de hilos: 12
+Speedup (por filas): 5.604178, Eficiencia: 0.467015
+Speedup (por columnas): 0.765639, Eficiencia: 0.063803
+

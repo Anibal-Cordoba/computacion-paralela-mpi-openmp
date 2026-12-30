@@ -1,0 +1,121 @@
+Nodos asignados: nodo21
+Procesos: 1  Tamaño: 480
+Tiempo secuencial: 0.355451 segundos
+Tiempo paralelo: 0.338694 segundos
+Speedup: 1.049473
+Eficiencia: 1.049473
+Procesos: 2  Tamaño: 480
+Tiempo secuencial: 0.370397 segundos
+Tiempo paralelo: 0.190243 segundos
+Speedup: 1.946965
+Eficiencia: 0.973482
+Procesos: 4  Tamaño: 480
+Tiempo secuencial: 0.379912 segundos
+Tiempo paralelo: 0.125663 segundos
+Speedup: 3.023265
+Eficiencia: 0.755816
+Procesos: 8  Tamaño: 480
+Tiempo secuencial: 0.315514 segundos
+Tiempo paralelo: 0.058577 segundos
+Speedup: 5.386356
+Eficiencia: 0.673294
+Procesos: 16  Tamaño: 480
+Tiempo secuencial: 0.443679 segundos
+Tiempo paralelo: 0.070909 segundos
+Speedup: 6.257012
+Eficiencia: 0.391063
+Procesos: 24  Tamaño: 480
+Tiempo secuencial: 0.451873 segundos
+Tiempo paralelo: 0.079447 segundos
+Speedup: 5.687765
+Eficiencia: 0.236990
+Procesos: 1  Tamaño: 960
+Tiempo secuencial: 4.686909 segundos
+Tiempo paralelo: 4.972013 segundos
+Speedup: 0.942658
+Eficiencia: 0.942658
+Procesos: 2  Tamaño: 960
+Tiempo secuencial: 4.465978 segundos
+Tiempo paralelo: 2.357162 segundos
+Speedup: 1.894642
+Eficiencia: 0.947321
+Procesos: 4  Tamaño: 960
+Tiempo secuencial: 4.403337 segundos
+Tiempo paralelo: 1.639826 segundos
+Speedup: 2.685247
+Eficiencia: 0.671312
+Procesos: 8  Tamaño: 960
+Tiempo secuencial: 4.654538 segundos
+Tiempo paralelo: 0.891759 segundos
+Speedup: 5.219502
+Eficiencia: 0.652438
+Procesos: 16  Tamaño: 960
+Tiempo secuencial: 5.239969 segundos
+Tiempo paralelo: 0.932356 segundos
+Speedup: 5.620137
+Eficiencia: 0.351259
+Procesos: 24  Tamaño: 960
+Tiempo secuencial: 5.361131 segundos
+Tiempo paralelo: 0.678769 segundos
+Speedup: 7.898318
+Eficiencia: 0.329097
+Procesos: 1  Tamaño: 1440
+Tiempo secuencial: 74.707078 segundos
+Tiempo paralelo: 73.393236 segundos
+Speedup: 1.017901
+Eficiencia: 1.017901
+Procesos: 2  Tamaño: 1440
+Tiempo secuencial: 71.270910 segundos
+Tiempo paralelo: 36.116451 segundos
+Speedup: 1.973364
+Eficiencia: 0.986682
+Procesos: 4  Tamaño: 1440
+Tiempo secuencial: 71.870537 segundos
+Tiempo paralelo: 18.588875 segundos
+Speedup: 3.866320
+Eficiencia: 0.966580
+Procesos: 8  Tamaño: 1440
+Tiempo secuencial: 72.698772 segundos
+Tiempo paralelo: 9.268097 segundos
+Speedup: 7.843981
+Eficiencia: 0.980498
+Procesos: 16  Tamaño: 1440
+Tiempo secuencial: 70.914516 segundos
+Tiempo paralelo: 5.127057 segundos
+Speedup: 13.831427
+Eficiencia: 0.864464
+Procesos: 24  Tamaño: 1440
+Tiempo secuencial: 71.886535 segundos
+Tiempo paralelo: 5.404920 segundos
+Speedup: 13.300203
+Eficiencia: 0.554175
+Procesos: 1  Tamaño: 1920
+Tiempo secuencial: 164.566482 segundos
+Tiempo paralelo: 165.622331 segundos
+Speedup: 0.993625
+Eficiencia: 0.993625
+Procesos: 2  Tamaño: 1920
+Tiempo secuencial: 165.369092 segundos
+Tiempo paralelo: 83.963733 segundos
+Speedup: 1.969530
+Eficiencia: 0.984765
+Procesos: 4  Tamaño: 1920
+Tiempo secuencial: 164.749356 segundos
+Tiempo paralelo: 42.878379 segundos
+Speedup: 3.842248
+Eficiencia: 0.960562
+Procesos: 8  Tamaño: 1920
+Tiempo secuencial: 164.923394 segundos
+Tiempo paralelo: 21.842536 segundos
+Speedup: 7.550561
+Eficiencia: 0.943820
+Procesos: 16  Tamaño: 1920
+Tiempo secuencial: 165.345739 segundos
+Tiempo paralelo: 12.499871 segundos
+Speedup: 13.227796
+Eficiencia: 0.826737
+Procesos: 24  Tamaño: 1920
+Tiempo secuencial: 162.150798 segundos
+Tiempo paralelo: 10.883495 segundos
+Speedup: 14.898781
+Eficiencia: 0.620783
